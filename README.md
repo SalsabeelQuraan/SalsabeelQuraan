@@ -139,6 +139,31 @@ End-to-end analytics platform: ETL pipeline, SQL Server database, 4-dashboard Po
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🎓 Smart QA
+**Academic Governance Platform · bilingual (English / Arabic, full RTL)**
+
+*Course quality you can measure. Workload students can manage.* Professors audit course quality, and students manage their workload, deadlines, exams and grades.
+
+- **For professors:** quality dashboard with a 16-week workload heatmap, CLO alignment audit, lecture and exam analysis (difficulty, discrimination, Cronbach's alpha), student-risk early warnings, and exportable reports (PDF / XLSX / CSV)
+- **For students:** workload heatmap, study planner with focus timer, GPA What-If calculator, `.ics` export, badges, XP levels and study streaks
+- **Secure by default:** JWT in an `httpOnly` cookie, CSRF protection, rate limiting, strict Content-Security-Policy, file-signature checks on uploads
+- **Quality engineering:** unit, frontend and API tests with `node:test`, plus a GitHub Actions CI pipeline running PostgreSQL 16
+- **Optional AI helpers (Claude)** for document review and topic extraction, with a rule-based fallback so everything works without an API key
+
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+
+📂 **[Repository →](https://github.com/SalsabeelQuraan/Smart-QA)**
+
+</td>
+</tr>
 </table>
 
 ---
@@ -172,7 +197,7 @@ End-to-end analytics platform: ETL pipeline, SQL Server database, 4-dashboard Po
 |---|---|
 | 📊 **Data & BI** | Data Analysis · Power BI · DAX · Data Modeling · KPI Development · ETL Design · Data Cleaning & Validation · Time-Series & Demand Forecasting |
 | 🗄️ **Databases** | SQL Server · PostgreSQL · Schema Design · Transactions & Row Locking · Data Integrity (ALCOA++) · IndexedDB |
-| 💻 **Development** | JavaScript (ES6) · Node.js · Express · REST API Design · JWT Authentication · Role-Based Access Control · Secure Coding · RTL Arabic UI |
+| 💻 **Development** | JavaScript (ES6) · Node.js · Express · REST API Design · JWT Authentication · Role-Based Access Control · Secure Coding · Automated Testing & CI (GitHub Actions) · RTL Arabic UI |
 | 🤝 **Professional** | Analytical Thinking · Attention to Detail · Stakeholder Communication · Project Coordination · Self-Learning |
 
 ---
