@@ -22,17 +22,20 @@
 
 Business Information Technology graduate from **Yarmouk University (2022–2026)** who sits where business meets technology. I design **ETL pipelines**, build **Power BI dashboards**, and ship **full-stack web apps** that replace manual processes with reliable, well-documented systems.
 
-- 🏭 Delivered an end-to-end production analytics platform for **JOSWE Pharmaceutical** as my graduation project, in collaboration with TechForward (Intaj Foundation).
+- 🏭 Delivered an end-to-end production analytics platform for **JOSWE Pharmaceutical** as my graduation project (SQL Server, ETL, Power BI, Node.js/Express), in collaboration with TechForward (Intaj Foundation).
 - 📊 Strong in **data analysis, business intelligence, and KPI design** with **Power BI, DAX, SQL Server, and Excel**.
 - 🌐 Build **REST APIs and web apps** with **Node.js, Express, and PostgreSQL**, with a focus on validation, security, and clean documentation.
-- 📈 Independently built a **demand-forecasting engine** (Holt-Winters, WAPE/RMSE backtesting) and a **retail inventory & POS system**.
+- 📈 Independently built **ForecastIQ** (demand forecasting with Holt-Winters and WAPE/RMSE backtesting), **RetailPulse** (inventory & POS), **Smart QA** (academic governance), and a full-stack task manager.
 - 🔐 Apply **ALCOA++ data-integrity** principles and secure-coding practices in everything I build.
+- 🗣️ Languages: **Arabic** and **English**.
+
+**Core competencies:** Data Analysis & Reporting · Business Intelligence · ETL Pipeline Design · Time-Series Forecasting · Full-Stack Web Development · REST API Design · Authentication & Role-Based Access Control · SQL Server & PostgreSQL · Data Integrity (ALCOA++) · Stakeholder Communication
 
 ---
 
 ## 🏆 Featured: Blistering Production Analytics Platform (BPAP)
 
-> **JOSWE Pharmaceutical** · Data Analyst / IT Engineer (Trainee) · Feb – Jun 2026
+> **JOSWE Pharmaceutical** · Data Analyst / IT Engineer (Trainee) · Feb – Jun 2026 · Amman, Jordan
 
 A production analytics and quality-improvement system that replaced manual Excel tracking in the Blistering Department (rooms B1–B7).
 
@@ -63,7 +66,7 @@ Full-stack system for small retail stores: ring up sales, track stock, raise pur
 - 20-endpoint REST API (Node.js, Express 5, PostgreSQL)
 - Transactional stock control with row-level locking (`SELECT … FOR UPDATE`)
 - Server-side pricing, tax, and profit calculation
-- Purchase-order workflow with full stock-movement audit trail
+- Purchase-order workflow (Draft → Ordered → Received) with full stock-movement audit trail
 - JWT + bcrypt, admin/cashier roles, rate limiting, CORS allow-list
 
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
@@ -84,8 +87,9 @@ Turns uploaded Excel/CSV sales history into forecasts, stock-out alerts, and sug
 
 - Custom damped Holt-Winters engine with auto-tuning and seasonality detection
 - Confidence intervals (80/95/99%), what-if scenarios, WAPE & RMSE backtesting
-- Reorder points, days of cover, and purchase-order suggestions
-- Secure ingestion: Web Worker parsing, zip-bomb protection, locale-aware dates/numbers
+- Reorder points, days of cover, suggested order quantities, and critical/low/healthy classification
+- Secure ingestion (.xlsx / .xls / .csv): Web Worker parsing, zip-bomb protection, column mapping, locale-aware dates/numbers
+- 6-page dashboard with custom SVG charts
 
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
 <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
@@ -147,9 +151,9 @@ End-to-end analytics platform: ETL pipeline, SQL Server database, 4-dashboard Po
 
 *Course quality you can measure. Workload students can manage.* Professors audit course quality, and students manage their workload, deadlines, exams and grades.
 
-- **For professors:** quality dashboard with a 16-week workload heatmap, CLO alignment audit, lecture and exam analysis (difficulty, discrimination, Cronbach's alpha), student-risk early warnings, and exportable reports (PDF / XLSX / CSV)
-- **For students:** workload heatmap, study planner with focus timer, GPA What-If calculator, `.ics` export, badges, XP levels and study streaks
-- **Secure by default:** JWT in an `httpOnly` cookie, CSRF protection, rate limiting, strict Content-Security-Policy, file-signature checks on uploads
+- **For professors:** quality dashboard with a 16-week workload heatmap, CLO alignment audit, lecture analysis (topic coverage, readability, Bloom balance), exam analysis (difficulty, discrimination, Cronbach's alpha), student-risk early warnings, and exportable reports (PDF / XLSX / CSV)
+- **For students:** workload heatmap, study planner with focus timer, exam readiness, GPA What-If calculator, `.ics` export, badges, XP levels and study streaks
+- **Secure by default:** JWT in an `httpOnly` cookie with revocation, CSRF protection, rate limiting, strict Content-Security-Policy, file-signature checks on uploads
 - **Quality engineering:** unit, frontend and API tests with `node:test`, plus a GitHub Actions CI pipeline running PostgreSQL 16
 - **Optional AI helpers (Claude)** for document review and topic extraction, with a rule-based fallback so everything works without an API key
 
@@ -160,7 +164,7 @@ End-to-end analytics platform: ETL pipeline, SQL Server database, 4-dashboard Po
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
 <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
 
-📂 **[Repository →](https://github.com/SalsabeelQuraan/Smart-QA)**
+📂 **[Repository →](https://github.com/SalsabeelQuraan/smart-qa)**
 
 </td>
 </tr>
@@ -195,19 +199,27 @@ End-to-end analytics platform: ETL pipeline, SQL Server database, 4-dashboard Po
 
 | Area | Skills |
 |---|---|
-| 📊 **Data & BI** | Data Analysis · Power BI · DAX · Data Modeling · KPI Development · ETL Design · Data Cleaning & Validation · Time-Series & Demand Forecasting |
-| 🗄️ **Databases** | SQL Server · PostgreSQL · Schema Design · Transactions & Row Locking · Data Integrity (ALCOA++) · IndexedDB |
-| 💻 **Development** | JavaScript (ES6) · Node.js · Express · REST API Design · JWT Authentication · Role-Based Access Control · Secure Coding · Automated Testing & CI (GitHub Actions) · RTL Arabic UI |
+| 📊 **Data & BI** | Data Analysis · Power BI · DAX · Data Modeling · KPI Development · ETL Pipeline Design · Data Cleaning & Validation · Excel · Time-Series Forecasting (Holt-Winters) · WAPE / RMSE |
+| 🗄️ **Databases** | SQL Server · PostgreSQL · SQL Querying · Schema Design · Transactions & Row-Level Locking · Data Integrity (ALCOA++) · IndexedDB |
+| 💻 **Development** | Python · C# · JavaScript (ES6) · Node.js · Express.js · HTML · CSS · Tailwind CSS · Web Workers · REST APIs · JWT · Role-Based Access Control · Secure Coding · Automated Testing & CI (GitHub Actions) · RTL Arabic UI |
+| 🧰 **Tools** | Power BI · Microsoft Excel · Word · PowerPoint · Git & GitHub |
 | 🤝 **Professional** | Analytical Thinking · Attention to Detail · Stakeholder Communication · Project Coordination · Self-Learning |
+| 🗣️ **Languages** | Arabic · English |
 
 ---
 
 ## 🎓 Education & Certifications
 
-- 🎓 **B.Sc. Business Information Technology**, Yarmouk University (2022–2026)
+- 🎓 **B.Sc. Business Information Technology**, Yarmouk University, Irbid, Jordan (2022–2026)
+  - Studied ERP (Odoo), Business Intelligence with Power BI, Database Management (SQL Server), C#, Python, and Web Development
+  - Graduation project with JOSWE Pharmaceutical and TechForward (Intaj Foundation), supervised by Dr. Alaadean Al-Hmoud
 - 📜 Full Stack Web Development, **HTUx** (2025)
 - ☁️ AWS Cloud Practitioner Essentials, **Amazon** (2025)
 - 📊 Data Analysis Essentials, **Cisco** (2026)
+- 🌐 English for IT 1, **Cisco** (2026)
+- 🏅 Graduation Project Certificate, **Intaj Foundation (TechForward)** (2026)
+
+🔗 **[View all certificates →](https://drive.google.com/drive/folders/14plUxNQjrfvZC4c4FgpmwSTUf17Ms_Sm?usp=sharing)**
 
 ---
 
